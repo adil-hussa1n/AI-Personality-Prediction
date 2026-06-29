@@ -36,9 +36,9 @@ env/
 !.env.example
 
 # ── Machine Learning ──────────────────────────────────────
-model/artifacts/*.joblib
-model/artifacts/*.pkl
-model/artifacts/*.json
+# model/artifacts/*.joblib
+# model/artifacts/*.pkl
+# model/artifacts/*.json
 !model/artifacts/.gitkeep
 
 # Large data files
