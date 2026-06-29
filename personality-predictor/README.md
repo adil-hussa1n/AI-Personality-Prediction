@@ -12,7 +12,7 @@
 
 **AI-powered MBTI personality prediction from text using NLP and Machine Learning.**
 
-[🚀 Live Demo](#) · [📖 API Docs](#api-documentation) · [🤖 How It Works](#how-it-works)
+[🚀 Live Demo](https://ai-personality-prediction.vercel.app/) · [📖 API Docs](https://ai-personality-prediction.onrender.com/docs) · [🤖 How It Works](#how-it-works)
 
 > ⚠️ **Educational purposes only.** Not a scientifically validated psychological assessment.
 
@@ -22,11 +22,9 @@
 
 ## 📸 Screenshots
 
-> _Screenshots go here after deployment_
-
 | Home Page | Predict Page | Results | Model Performance |
 |-----------|-------------|---------|-------------------|
-| ![Home]() | ![Predict]() | ![Results]() | ![Performance]() |
+| ![Home](docs/screenshots/home.png) | ![Predict](docs/screenshots/predict.png) | ![Results](docs/screenshots/results.png) | ![Performance](docs/screenshots/performance.png) |
 
 ---
 
