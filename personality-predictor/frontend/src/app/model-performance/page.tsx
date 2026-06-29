@@ -165,9 +165,17 @@ export default function ModelPerformancePage() {
                        style={{ background: `${card.color}15` }}>
                     <Icon size={18} style={{ color: card.color }} />
                   </div>
-                  <div>
-                    <div className="text-2xl font-black text-white">{card.value}</div>
-                    <div className="text-xs text-white/40 mt-0.5">{card.label}</div>
+                  <div className="min-w-0 flex-1">
+                    <div className={`font-black text-white tracking-tight leading-tight ${
+                      card.value.length > 15
+                        ? "text-base sm:text-lg md:text-xl break-words"
+                        : card.value.length > 10
+                          ? "text-lg sm:text-xl md:text-2xl break-words"
+                          : "text-2xl"
+                    }`}>
+                      {card.value}
+                    </div>
+                    <div className="text-xs text-white/40 mt-1">{card.label}</div>
                   </div>
                 </div>
               </motion.div>
